@@ -7,7 +7,9 @@ class AppColors {
   static const greenColor = Color(0xFF159470);
   static const redColor = Color(0xFFA43737);
   static const strokeColor = Color(0xFF3F3F3F);
+  static const strokeColor2 = Color(0xFFD9DBE9);
   static const tertiaryColor = Color(0xFFBFBFBF);
+  static const tertiaryColor2 = Color(0xFFA2A2A2);
 
  //Linear Gradients
   static const goldR1Color1 = Color(0xFFAC9252); // rgba(172, 146, 82, 1)

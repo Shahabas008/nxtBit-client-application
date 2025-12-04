@@ -112,7 +112,7 @@ class WelcomeScreen extends StatelessWidget {
                     onTap: () {
                       Navigator.pushReplacementNamed(
                         context,
-                        RouterConstants.welcomeRoute,
+                        RouterConstants.onBoardingRoute,
                       );
                     },
                   ),

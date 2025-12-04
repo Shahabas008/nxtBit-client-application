@@ -35,7 +35,7 @@ class PrimaryButton extends StatelessWidget {
       child: Container(
         alignment: Alignment.center,
         width: double.infinity,
-        height: height ?? (70.dp),
+        height: height ?? (65.dp),
         padding:
             padding ?? EdgeInsets.symmetric(vertical: 9.dp, horizontal: 16.dp),
         decoration: BoxDecoration(

@@ -7,6 +7,9 @@ import 'package:nxtbit_client_application/app/router/router.dart';
 import 'package:nxtbit_client_application/src/application/connectivity_bloc/connectivity_bloc.dart';
 import 'package:nxtbit_client_application/src/presentation/core/constants/app_color.dart';
 import 'package:nxtbit_client_application/src/presentation/core/constants/app_typography.dart';
+import 'package:nxtbit_client_application/src/presentation/view/login_screen/login_screen.dart';
+import 'package:nxtbit_client_application/src/presentation/view/otp_screen/otp_screen.dart';
+import 'package:nxtbit_client_application/src/presentation/view/sign_up.dart/sign_up.dart';
 import 'package:nxtbit_client_application/src/presentation/view/splash_screen/splash_screen.dart';
 import 'package:nxtbit_client_application/src/presentation/view/welcome_screen/welcome_screen.dart';
 import 'package:the_responsive_builder/the_responsive_builder.dart';
@@ -98,7 +101,7 @@ class MyApp extends StatelessWidget {
               highlightColor: Colors.transparent,
             ),
             onGenerateRoute: AppRouter.generateRoute,
-            home: const WelcomeScreen(),
+            home: const SplashScreen(),
           ),
         );
       },
